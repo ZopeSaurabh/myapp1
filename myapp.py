@@ -1,1 +1,1 @@
-print("Hello from Dockerized Python App!")
+print("Pipeline Trigger Successful!")
